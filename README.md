@@ -94,5 +94,4 @@ Open a complaint ticket for a delay on M2 on 2026-11-01. I request a refund. It 
 - تهيئة Chroma الحالية لا تحدد حفظًا دائمًا؛ تُعاد الفهرسة عند إعادة تشغيل الإعداد.
 
 SDAIA Academy  GenAI Solutions
-[https://sdaia.gov.sa/ar/Sectors/BuildingCapacity/academy/Pages/default.aspx
-](https://github.com/SDAIAAcademy)
+https://github.com/SDAIAAcademy
